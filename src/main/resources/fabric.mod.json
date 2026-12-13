@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "prestige",
+  "name": "Prestige",
+  "version": "${version}",
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "dev.zprestige.modinjector.PrestigeSupportLoader"
+    ],
+    "client": [
+      "dev.zprestige.modinjector.PrestigeModInjector"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21 <26.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
